@@ -1,0 +1,50 @@
+﻿# Environment variables (CRITICAL - contains passwords!)
+.env
+.env.*
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Ollama models
+ollama_models/
+
+# Conversation storage
+conversations/
+*.json
+
+# Backup files
+*.bak
+*.backup
+
+# Uploads
+uploads/
